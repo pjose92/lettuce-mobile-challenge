@@ -11,7 +11,7 @@ interface BlogCardProps {
 export function BlogCard({ blog, onPress }: BlogCardProps) {
   return (
     <Pressable style={styles.card} onPress={onPress}>
-      <View>
+      <View style={styles.imageContainer}>
         {!!blog.image && (
           <Image
             source={{ uri: blog.image }}
@@ -38,6 +38,12 @@ const styles = StyleSheet.create({
   card: {
     flexDirection: "row",
     marginBottom: 24,
+  },
+
+  imageContainer: {
+    width: 150,
+    height: 100,
+    position: "relative",
   },
 
   image: {

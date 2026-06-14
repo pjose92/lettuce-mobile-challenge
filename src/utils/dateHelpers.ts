@@ -1,10 +1,44 @@
+const parseBlogDate = (dateString: string): Date | null => {
+  if (!dateString) return null;
+
+  const parts = dateString.replace(",", "").split(" ");
+
+  if (parts.length !== 3) return null;
+
+  const [monthName, dayString, yearString] = parts;
+
+  const monthMap: Record<string, number> = {
+    January: 0,
+    February: 1,
+    March: 2,
+    April: 3,
+    May: 4,
+    June: 5,
+    July: 6,
+    August: 7,
+    September: 8,
+    October: 9,
+    November: 10,
+    December: 11,
+  };
+
+  const month = monthMap[monthName];
+  const day = Number(dayString);
+  const year = Number(yearString);
+
+  if (month === undefined || Number.isNaN(day) || Number.isNaN(year)) {
+    return null;
+  }
+
+  return new Date(year, month, day);
+};
+
 export const isNewBlog = (dateString: string): boolean => {
-  if (!dateString) return false;
+  const blogDate = parseBlogDate(dateString);
 
-  const blogDate = new Date(dateString);
+  if (!blogDate) return false;
+
   const now = new Date();
-
-  if (Number.isNaN(blogDate.getTime())) return false;
 
   const diffInMs = now.getTime() - blogDate.getTime();
   const diffInDays = diffInMs / (1000 * 60 * 60 * 24);
@@ -13,17 +47,13 @@ export const isNewBlog = (dateString: string): boolean => {
 };
 
 export const formatBlogDate = (dateString: string): string => {
-  if (!dateString) return '';
+  const date = parseBlogDate(dateString);
 
-  const date = new Date(dateString);
+  if (!date) return dateString;
 
-  if (Number.isNaN(date.getTime())) {
-    return dateString;
-  }
-
-  return date.toLocaleDateString('en-US', {
-    month: 'long',
-    day: 'numeric',
-    year: 'numeric',
+  return date.toLocaleDateString("en-US", {
+    month: "long",
+    day: "numeric",
+    year: "numeric",
   });
 };

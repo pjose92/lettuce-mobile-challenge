@@ -13,18 +13,14 @@ const styles = StyleSheet.create({
     position: "absolute",
     top: 7,
     left: 4,
+    zIndex: 10,
+    elevation: 10,
 
     width: 71,
     height: 30,
 
     backgroundColor: "#258834",
-
     borderRadius: 22,
-
-    paddingTop: 4,
-    paddingBottom: 4,
-    paddingLeft: 16,
-    paddingRight: 16,
 
     justifyContent: "center",
     alignItems: "center",
@@ -32,14 +28,10 @@ const styles = StyleSheet.create({
 
   text: {
     color: "#FFFFFF",
-
     fontSize: 15,
-    // fontWeight: "600",
-
+    fontWeight: "400",
     lineHeight: 22,
-
     letterSpacing: -0.24,
-
     textAlign: "center",
   },
 });

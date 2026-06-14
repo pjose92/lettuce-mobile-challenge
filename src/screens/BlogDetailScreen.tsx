@@ -1,4 +1,12 @@
-import { Image, Pressable, ScrollView, StyleSheet, Text, View, useWindowDimensions } from "react-native";
+import {
+  Image,
+  Pressable,
+  ScrollView,
+  StyleSheet,
+  Text,
+  View,
+  useWindowDimensions,
+} from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { NativeStackScreenProps } from "@react-navigation/native-stack";
 import RenderHTML from "react-native-render-html";
@@ -17,10 +25,16 @@ export default function BlogDetailScreen({ route, navigation }: Props) {
       <ScrollView style={styles.container} showsVerticalScrollIndicator={false}>
         <View>
           {!!blog.image && (
-            <Image source={{ uri: blog.image }} style={styles.heroImage} resizeMode="cover" />
+            <Image
+              source={{ uri: blog.image }}
+              style={styles.heroImage}
+              resizeMode="cover"
+            />
           )}
 
-          <Pressable style={styles.backButton} onPress={() => navigation.goBack()}>
+          <Pressable
+            style={styles.backButton}
+            onPress={() => navigation.goBack()}>
             <Text style={styles.backText}>←</Text>
           </Pressable>
         </View>
