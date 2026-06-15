@@ -2,6 +2,7 @@ import { Image, Pressable, StyleSheet, Text, View } from "react-native";
 import { Blog } from "../types/blog";
 import { formatBlogDate, isNewBlog } from "../utils/dateHelpers";
 import { NewBadge } from "./NewBadge";
+import {COLORS, SPACING, CARD_IMAGE, TYPOGRAPHY} from '../constants/theme';
 
 interface BlogCardProps {
   blog: Blog;
@@ -37,41 +38,41 @@ export function BlogCard({ blog, onPress }: BlogCardProps) {
 const styles = StyleSheet.create({
   card: {
     flexDirection: "row",
-    marginBottom: 24,
+    marginBottom: SPACING.lg,
   },
 
   imageContainer: {
-    width: 150,
-    height: 100,
+    width: CARD_IMAGE.width,
+    height: CARD_IMAGE.height,
     position: "relative",
   },
 
   image: {
-    width: 150,
-    height: 100,
-    borderRadius: 4,
-    backgroundColor: "#E5E7EB",
+    width: CARD_IMAGE.width,
+    height: CARD_IMAGE.height,
+    borderRadius: CARD_IMAGE.borderRadius,
+    backgroundColor: COLORS.white,
   },
 
   content: {
     flex: 1,
-    marginLeft: 16,
+    marginLeft: SPACING.md,
     paddingTop: 0,
   },
 
   title: {
-    fontSize: 17,
-    lineHeight: 22,
+    fontSize: TYPOGRAPHY.title.fontSize,
+    lineHeight: TYPOGRAPHY.title.lineHeight,
     fontWeight: "700",
-    color: "#3A3036",
+    color: COLORS.charcoal,
     marginBottom: 14,
   },
 
   date: {
-    fontSize: 15,
-    lineHeight: 22,
+    fontSize: TYPOGRAPHY.date.fontSize,
+    lineHeight: TYPOGRAPHY.date.lineHeight,
     fontWeight: "400",
-    letterSpacing: -0.24,
-    color: "#41424A",
+    letterSpacing: TYPOGRAPHY.date.letterSpacing,
+    color: COLORS.charcoalLight,
   },
 });

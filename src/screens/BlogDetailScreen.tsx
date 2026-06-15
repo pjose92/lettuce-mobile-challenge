@@ -13,6 +13,8 @@ import RenderHTML from "react-native-render-html";
 
 import { RootStackParamList } from "../navigation/AppNavigator";
 import { formatBlogDate } from "../utils/dateHelpers";
+import {COLORS, SPACING, CARD_IMAGE, TYPOGRAPHY} from '../constants/theme';
+
 
 type Props = NativeStackScreenProps<RootStackParamList, "BlogDetail">;
 
@@ -70,16 +72,16 @@ export default function BlogDetailScreen({ route, navigation }: Props) {
 const styles = StyleSheet.create({
   screen: {
     flex: 1,
-    backgroundColor: "#F2F2F2",
+    backgroundColor: COLORS.white,
   },
   container: {
     flex: 1,
-    backgroundColor: "#FFFFFF",
+    backgroundColor: COLORS.white,
   },
   heroImage: {
     width: "100%",
     height: 180,
-    backgroundColor: "#EDEDEB",
+    backgroundColor: COLORS.gray200,
   },
   backButton: {
     position: "absolute",
@@ -88,76 +90,76 @@ const styles = StyleSheet.create({
     width: 58,
     height: 58,
     borderRadius: 29,
-    backgroundColor: "#FFFFFF",
+    backgroundColor: COLORS.white,
     justifyContent: "center",
     alignItems: "center",
   },
   backText: {
     fontSize: 34,
     lineHeight: 38,
-    color: "#3A3036",
+    color: COLORS.charcoal,
   },
   content: {
     paddingHorizontal: 20,
-    paddingTop: 24,
+    paddingTop: SPACING.lg,
     paddingBottom: 40,
   },
   title: {
     fontSize: 28,
     lineHeight: 36,
     fontWeight: "700",
-    color: "#3A3036",
+    color: COLORS.charcoal,
     marginBottom: 8,
   },
   date: {
-    fontSize: 17,
-    lineHeight: 24,
-    color: "#41424A",
+    fontSize: TYPOGRAPHY.date.fontSize,
+    lineHeight: SPACING.lg,
+    color: COLORS.charcoalLight,
     marginBottom: 28,
   },
   tagline: {
     fontSize: 20,
     lineHeight: 28,
     fontWeight: "600",
-    color: "#3A3036",
+    color: COLORS.charcoal,
     marginBottom: 20,
   },
   htmlBody: {
-    color: "#3A3036",
+    color: COLORS.charcoal,
     fontSize: 18,
     lineHeight: 26,
   },
   paragraph: {
-    color: "#3A3036",
+    color: COLORS.charcoal,
     fontSize: 18,
     lineHeight: 26,
-    marginBottom: 16,
+    marginBottom: SPACING.md,
   },
   link: {
-    color: "#258834",
+    color: "#COLORS.lettucePrimary",
     textDecorationLine: "none",
   },
   strong: {
     fontWeight: "700",
   },
   heading: {
-    color: "#3A3036",
-    fontSize: 24,
-    lineHeight: 32,
+    color: COLORS.charcoal,
+    fontSize: SPACING.lg,
+    lineHeight: SPACING.xl,
     fontWeight: "700",
-    marginTop: 24,
+    marginTop: SPACING.lg,
     marginBottom: 12,
   },
   inlineImage: {
-    borderRadius: 4,
+    borderRadius: CARD_IMAGE.borderRadius,
     marginTop: 12,
     marginBottom: 12,
   },
   list: {
-    marginBottom: 16,
+    marginBottom: SPACING.md,
   },
   listItem: {
-    color: "#3A3036",
+    color: COLORS.charcoal,
     fontSize: 18,
     lineHeight: 26,
     marginBottom: 8,

@@ -1,4 +1,5 @@
 import { StyleSheet, Text, View } from "react-native";
+import {COLORS, SPACING, BADGE, TYPOGRAPHY} from '../constants/theme';
 
 export function NewBadge() {
   return (
@@ -12,26 +13,26 @@ const styles = StyleSheet.create({
   badge: {
     position: "absolute",
     top: 7,
-    left: 4,
+    left: SPACING.xs,
     zIndex: 10,
     elevation: 10,
 
-    width: 71,
-    height: 30,
+    width: BADGE.width,
+    height: BADGE.height,
 
-    backgroundColor: "#258834",
-    borderRadius: 22,
+    backgroundColor: COLORS.lettucePrimary,
+    borderRadius: BADGE.borderRadius,
 
     justifyContent: "center",
     alignItems: "center",
   },
 
   text: {
-    color: "#FFFFFF",
-    fontSize: 15,
+    color: COLORS.white,
+    fontSize: TYPOGRAPHY.badge.fontSize,
     fontWeight: "400",
-    lineHeight: 22,
-    letterSpacing: -0.24,
+    lineHeight: TYPOGRAPHY.badge.lineHeight,
+    letterSpacing: TYPOGRAPHY.badge.letterSpacing,
     textAlign: "center",
   },
 });
