@@ -1,5 +1,7 @@
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { BlogTopic } from "../types/blog";
+import {COLORS, SPACING, TYPOGRAPHY} from '../constants/theme';
+
 
 const TOPICS: BlogTopic[] = ["All Articles", "Openings", "Guides"];
 
@@ -34,36 +36,36 @@ const styles = StyleSheet.create({
     flexDirection: "row",
 
     borderBottomWidth: 1,
-    borderBottomColor: "#EDEDEB",
+    borderBottomColor: COLORS.gray200,
 
-    paddingHorizontal: 16,
+    paddingHorizontal: SPACING.md,
     height: 29,
 
-    marginBottom: 24,
+    marginBottom: SPACING.lg,
   },
 
   tab: {
-    marginRight: 24,
+    marginRight: SPACING.lg,
     paddingBottom: 7,
   },
 
   activeTab: {
     borderBottomWidth: 2,
-    borderBottomColor: "#258834",
+    borderBottomColor: COLORS.lettucePrimary,
   },
 
   tabText: {
-    fontSize: 15,
+    fontSize: TYPOGRAPHY.tab.fontSize,
     fontWeight: "400",
 
-    lineHeight: 22,
-    letterSpacing: -0.24,
+    lineHeight: TYPOGRAPHY.tab.lineHeight,
+    letterSpacing: TYPOGRAPHY.tab.letterSpacing,
 
-    color: "#194A23",
+    color: COLORS.greenMedium,
   },
 
   activeTabText: {
     fontWeight: "600",
-    color: "#258834",
+    color: COLORS.lettucePrimary,
   },
 });

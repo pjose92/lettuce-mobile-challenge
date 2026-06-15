@@ -8,6 +8,7 @@ import { FilterTabs } from "../components/FilterTabs";
 import { useBlogs } from "../hooks/useBlogs";
 import { BlogTopic } from "../types/blog";
 import { RootStackParamList } from "../navigation/AppNavigator";
+import {COLORS, SPACING} from '../constants/theme';
 
 type Props = NativeStackScreenProps<RootStackParamList, "BlogList">;
 
@@ -65,7 +66,7 @@ export default function BlogListScreen({ navigation }: Props) {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#FFFFFF",
+    backgroundColor: COLORS.white,
   },
   center: {
     flex: 1,
@@ -76,13 +77,13 @@ const styles = StyleSheet.create({
     fontSize: 28,
     fontWeight: "700",
     lineHeight: 39.2,
-    color: "#3A3036",
-    marginLeft: 16,
-    marginTop: 16,
-    marginBottom: 24,
+    color: COLORS.charcoal,
+    marginLeft: SPACING.md,
+    marginTop: SPACING.md,
+    marginBottom: SPACING.lg,
   },
   listContent: {
-    paddingHorizontal: 24,
-    paddingBottom: 32,
+    paddingHorizontal: SPACING.lg,
+    paddingBottom: SPACING.xl,
   },
 });
