@@ -1,5 +1,5 @@
 import { StyleSheet, Text, View } from "react-native";
-import {COLORS, SPACING, BADGE, TYPOGRAPHY} from '../constants/theme';
+import { COLORS, SPACING, BADGE, TYPOGRAPHY } from "../constants/theme";
 
 export function NewBadge() {
   return (

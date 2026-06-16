@@ -13,8 +13,7 @@ import RenderHTML from "react-native-render-html";
 
 import { RootStackParamList } from "../navigation/AppNavigator";
 import { formatBlogDate } from "../utils/dateHelpers";
-import {COLORS, SPACING, CARD_IMAGE, TYPOGRAPHY} from '../constants/theme';
-
+import { COLORS, SPACING, CARD_IMAGE, TYPOGRAPHY } from "../constants/theme";
 
 type Props = NativeStackScreenProps<RootStackParamList, "BlogDetail">;
 
@@ -100,7 +99,7 @@ const styles = StyleSheet.create({
     color: COLORS.charcoal,
   },
   content: {
-    paddingHorizontal: 20,
+    paddingHorizontal: SPACING.md,
     paddingTop: SPACING.lg,
     paddingBottom: 40,
   },
@@ -113,7 +112,7 @@ const styles = StyleSheet.create({
   },
   date: {
     fontSize: TYPOGRAPHY.date.fontSize,
-    lineHeight: SPACING.lg,
+    lineHeight: 24,
     color: COLORS.charcoalLight,
     marginBottom: 28,
   },
@@ -126,17 +125,15 @@ const styles = StyleSheet.create({
   },
   htmlBody: {
     color: COLORS.charcoal,
-    fontSize: 18,
-    lineHeight: 26,
+    ...TYPOGRAPHY.body,
   },
   paragraph: {
     color: COLORS.charcoal,
-    fontSize: 18,
-    lineHeight: 26,
+    ...TYPOGRAPHY.body,
     marginBottom: SPACING.md,
   },
   link: {
-    color: "#COLORS.lettucePrimary",
+    color: COLORS.lettucePrimary,
     textDecorationLine: "none",
   },
   strong: {
@@ -144,11 +141,11 @@ const styles = StyleSheet.create({
   },
   heading: {
     color: COLORS.charcoal,
-    fontSize: SPACING.lg,
-    lineHeight: SPACING.xl,
+    ...TYPOGRAPHY.heading,
     fontWeight: "700",
     marginTop: SPACING.lg,
     marginBottom: 12,
+    backgroundColor: "red",
   },
   inlineImage: {
     borderRadius: CARD_IMAGE.borderRadius,
@@ -160,8 +157,7 @@ const styles = StyleSheet.create({
   },
   listItem: {
     color: COLORS.charcoal,
-    fontSize: 18,
-    lineHeight: 26,
-    marginBottom: 8,
+    ...TYPOGRAPHY.body,
+    marginBottom: SPACING.sm,
   },
 });

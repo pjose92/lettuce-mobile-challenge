@@ -8,7 +8,7 @@ import { FilterTabs } from "../components/FilterTabs";
 import { useBlogs } from "../hooks/useBlogs";
 import { BlogTopic } from "../types/blog";
 import { RootStackParamList } from "../navigation/AppNavigator";
-import {COLORS, SPACING} from '../constants/theme';
+import { COLORS, SPACING } from "../constants/theme";
 
 type Props = NativeStackScreenProps<RootStackParamList, "BlogList">;
 

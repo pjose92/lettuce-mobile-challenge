@@ -1,7 +1,6 @@
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { BlogTopic } from "../types/blog";
-import {COLORS, SPACING, TYPOGRAPHY} from '../constants/theme';
-
+import { COLORS, SPACING, TYPOGRAPHY } from "../constants/theme";
 
 const TOPICS: BlogTopic[] = ["All Articles", "Openings", "Guides"];
 

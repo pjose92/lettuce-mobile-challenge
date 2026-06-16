@@ -50,6 +50,16 @@ export const TYPOGRAPHY = {
     fontSize: 17,
     lineHeight: 28,
   },
+
+  heading: {
+    fontSize: 24,
+    lineHeight: 32,
+  },
+
+  body: {
+    fontSize: 18,
+    lineHeight: 26,
+  },
 };
 
 export const CARD_IMAGE = {
