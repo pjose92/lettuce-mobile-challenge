@@ -2,7 +2,7 @@ import { Image, Pressable, StyleSheet, Text, View } from "react-native";
 import { Blog } from "../types/blog";
 import { formatBlogDate, isNewBlog } from "../utils/dateHelpers";
 import { NewBadge } from "./NewBadge";
-import {COLORS, SPACING, CARD_IMAGE, TYPOGRAPHY} from '../constants/theme';
+import { COLORS, SPACING, CARD_IMAGE, TYPOGRAPHY } from "../constants/theme";
 
 interface BlogCardProps {
   blog: Blog;
@@ -69,8 +69,7 @@ const styles = StyleSheet.create({
   },
 
   date: {
-    fontSize: TYPOGRAPHY.date.fontSize,
-    lineHeight: TYPOGRAPHY.date.lineHeight,
+    ...TYPOGRAPHY.date,
     fontWeight: "400",
     letterSpacing: TYPOGRAPHY.date.letterSpacing,
     color: COLORS.charcoalLight,
