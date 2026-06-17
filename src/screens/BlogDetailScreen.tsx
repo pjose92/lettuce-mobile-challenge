@@ -145,7 +145,6 @@ const styles = StyleSheet.create({
     fontWeight: "700",
     marginTop: SPACING.lg,
     marginBottom: 12,
-    backgroundColor: "red",
   },
   inlineImage: {
     borderRadius: CARD_IMAGE.borderRadius,
